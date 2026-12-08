@@ -2,8 +2,10 @@
 
 An English draughts (8x8 checkers) engine for the make.fun bounty
 "tiny-checkers-01-run-20261201", packed into a single `main.py` of
-3,554 bytes (limit 4,096). The file is a self-unpacking loader: the engine
-source (6,663 bytes) is zlib-compressed and base85-encoded inside it.
+3,146 bytes (limit 4,096). The file is the kit's makefun-compress/v1
+stub: the readable engine source in `engine.py` (7,102 bytes) is
+LZMA-compressed inside it, produced by
+`node cli/makefun.mjs compress engine.py --out main.py`.
 
 The engine:
 
