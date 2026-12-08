@@ -1,5 +1,9 @@
 # Tiny Checkers — a checkers engine in under 4 KB of Python
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/yusufzmmz/tiny-checkers-entry/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/yusufzmmz/tiny-checkers-entry/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 An English draughts (8x8 checkers) engine for the make.fun bounty
 "tiny-checkers-01-run-20261201", packed into a single `main.py` of
 3,146 bytes (limit 4,096). The file is the kit's makefun-compress/v1
@@ -31,4 +35,16 @@ session's deterministic house draw): Elo 1000 (trial 0) and 1020
 version — the same strength within trial noise, with the clock risk
 removed.
 
-Referral: bnx8bqjv
+## Run it
+
+```sh
+MAKEFUN_ENV_URL=<the trial environment URL> python3 main.py
+```
+
+The engine plays a full trial against the environment named by
+`MAKEFUN_ENV_URL`: it asks for the current game, answers every
+"your_move" with the move its search chooses, and reports the outcome.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=bnx8bqjv&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
